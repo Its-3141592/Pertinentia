@@ -50,7 +50,7 @@ Relevant references and research notes will be progressively documented as the p
 
 ## A note about the project
 
-Pertinentia is being developed by me, an independent young learner who is currently studying programming as a hobby and exploring artificial intelligence.
+Pertinentia is being developed by me, an independent young learner who is currently studying programming as a hobby and exploring artificial intelligence, and hates seen AI replace humans, and do the homework of my classmates without explaining them how to do it by themselves.
 
 It is not a finished AI system, a production-ready assistant, or a claim of original scientific breakthroughs. In reality, I dob't even know if this will even open. This is actually my first project of Python! 
 
