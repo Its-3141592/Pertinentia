@@ -26,7 +26,7 @@ These are not capabilities that the current system possesses, but interests and 
 
 ## Development philosophy
 
-Pertinentia is being developed in a slowly, but confidently. Again, this is a small (in a future big) project made for research and for fun, actually.
+Pertinentia is being developed being developed slowly, but confidently. Again, this is a small (in a future big) project made for research and for fun, actually.
 
 Its development emphasizes:
 
@@ -50,9 +50,9 @@ Relevant references and research notes will be progressively documented as the p
 
 ## A note about the project
 
-Pertinentia is being developed by me, an independent young learner who is currently studying programming as a hobby and exploring artificial intelligence, and hates seen AI replace humans, and do the homework of my classmates without explaining them how to do it by themselves.
+Pertinentia is being developed by me, an independent young learner who is currently studying programming as a hobby and exploring artificial intelligence, and dislikes seeing AI replace humans, and do the homework of my classmates without explaining them how to do it by themselves.
 
-It is not a finished AI system, a production-ready assistant, or a claim of original scientific breakthroughs. In reality, I dob't even know if this will even open. This is actually my first project of Python! 
+It is not a finished AI system, a production-ready assistant, or a claim of original scientific breakthroughs. In reality, I don't even know if this will even open. This is actually my first project of Python! 
 
 English is not my first language, so, if mistakes are made, they will eventually be fixed. Same with code, nothing is really ready, honestly. 
 
