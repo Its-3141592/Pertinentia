@@ -22,3 +22,5 @@ def receive_input(text):
     else:
         return prepare_input(text)
 
+validate_input("Hola")
+
