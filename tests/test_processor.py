@@ -37,3 +37,9 @@ def test_receive_input_rejects_empty_text():
 
 def test_receive_input_rejects_integer():
     assert receive_input(123) is None;
+
+from pertinentia.core.controller import PertinentiaController
+
+def test_can_create_instance():
+    my_pertinentia = PertinentiaController()
+    assert my_pertinentia.name == "pertinentia"
